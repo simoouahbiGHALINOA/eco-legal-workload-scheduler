@@ -1,0 +1,29 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Legal Matter Workload Scheduler</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #172033; background: #f3f6fb; }
+    body { max-width: 880px; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6; }
+    main { background: white; border: 1px solid #dce4ef; border-radius: 14px; padding: 2rem; box-shadow: 0 12px 35px #17203312; }
+    h1 { line-height: 1.2; } a { color: #124e96; } code { background: #eef2f8; padding: .15rem .35rem; border-radius: 4px; }
+    .notice { border-left: 4px solid #2866a8; padding: .75rem 1rem; background: #f2f7fc; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Legal Matter Workload Scheduler</h1>
+  <p>A deterministic Rust planner for deadline-driven legal work and limited team capacity.</p>
+  <ul>
+    <li>Prioritizes deadlines, then explicit matter-work priority.</li>
+    <li>Honors prerequisite tasks and daily capacity limits.</li>
+    <li>Separates tasks that share an exclusive operational resource.</li>
+    <li>Explains deferred work rather than silently dropping it.</li>
+  </ul>
+  <p class="notice">This is a planning library, not legal advice or a court-calendar service. Scheduling resource tags do not establish or resolve legal conflicts. Use opaque references and never publish privileged matter details.</p>
+  <p><a href="https://github.com/simoouahbighalinoa/eco-legal-workload-scheduler">Source repository</a> · <a href="architecture.md">Architecture</a></p>
+</main>
+</body>
+</html>
