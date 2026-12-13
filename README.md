@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## ⚖️ 📜 📅 ⏱️ 🧰 🥦 🦦 Legal Workload Scheduler
+## ⚖️ Legal Workload Scheduler
 
-**About:** Rust legal matter scheduler that respects court deadlines, task dependencies, daily team capacity, and operational resource conflicts.
+**About 📜:** Rust legal matter scheduler that respects court deadlines, task dependencies, 📅 daily team capacity, and operational resource conflicts. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-legal-workload-scheduler/](https://simoouahbighalinoa.github.io/eco-legal-workload-scheduler/)
+⏱️ **Website:** [https://simoouahbighalinoa.github.io/eco-legal-workload-scheduler/](https://simoouahbighalinoa.github.io/eco-legal-workload-scheduler/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥦
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦦 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
